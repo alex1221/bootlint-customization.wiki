@@ -1,8 +1,8 @@
-## Lint Problem ID Index
+## 问题链接索引列表
 
-### Warnings
+### 警告
 
-Warnings represents *potential* errors. **They may have false-positives.**
+警告代表 *潜在的* 错误. **他们可能有误报.**
 
 * [[W001]] (`<meta charset="UTF-8">`)
 * [[W002]] (X-UA-Compatible)

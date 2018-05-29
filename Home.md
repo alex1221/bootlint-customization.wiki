@@ -25,7 +25,7 @@ Warnings 代表 *潜在的* 错误. **他们可能有误报.**
 
 ### Errors
 
-Errors 代表 *明确的* 错误. 在[the "Caveats" section of the README](https://github.com/alex1221/bootlint-customization/blob/master/README.md#caveats)解释的假设下, 他们不应该有任何误报。
+Errors 代表 *明确的* 错误. 在[README的注意事项](https://github.com/alex1221/bootlint-customization#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)解释的假设下, 他们不应该有任何误报。
 
 * [[E001]] (`DOCTYPE`需要HTML5)
 * [[E002]] (Bootstrap v2 的栅格)

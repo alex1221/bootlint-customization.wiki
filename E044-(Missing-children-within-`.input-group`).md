@@ -1,10 +1,10 @@
 # E044
 
-## `.input-group` must have a `.form-control` and either `.input-group-addon` or `.input-group-btn`.
+## `.input-group` 必须有一个 `.form-control` 组合一个 `.input-group-addon` 或组合一个 `.input-group-btn`.
 
-`.input-group`s are meant to contain both a `.form-control` and at least one addon such as `.input-group-addon` or `.input-group-btn`. Omitting the addon can cause the `.form-control` to lose styling. Omitting the control doesn't make sense and causes some styles to be lost. Ensure you have all the required element with the correct classes within an `.input-group`.
+`.input-group` 必须至少包含两个子元素， 一个必须是 `.form-control` 另一个必须是 `.input-group-addon` 或 `.input-group-btn`。 否则, 即使使用了 `.input-group` 也是没有意义的。
 
-Wrong:
+错误的:
 
 ```html
 <div class="input-group">
@@ -16,7 +16,7 @@ Wrong:
 </div>
 ```
 
-Right:
+正确的:
 
 ```html
 <div class="input-group">
